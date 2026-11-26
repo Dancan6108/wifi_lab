@@ -10,6 +10,9 @@ cd wifi_lab
 chmod +x wifi.py
 
 
+sudo python3 wifi.py --interface wlan0
+
+
 
 ## 1. What Is This Project?
 
