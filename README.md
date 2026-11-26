@@ -1,12 +1,11 @@
-# wifi# WiFi Security Lab - WPA2 Handshake Learning Tool
-**Purpose:** Educational Lab ONLY - For Learning How WiFi Security Works
+WiFi Security Lab - WPA2 Handshake Learning Tool
+sudo apt update
+sudo apt install git
+git clone https://github.com/Dancan6108/wifi_lab.git
+cd wifi_lab.py
+chmod +x wifi.py
 
-> ⚠️ ETHICAL USE ONLY
-> This project is for testing on YOUR OWN router / YOUR OWN hotspot in a controlled lab, with written permission.
-> Do NOT use it on school WiFi, neighbour WiFi, public WiFi, or any network you do not own.
-> Unauthorized use is illegal in Kenya under the Computer Misuse and Cybercrimes Act.
 
----
 
 ## 1. What Is This Project?
 
