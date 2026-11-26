@@ -5,7 +5,7 @@ sudo apt install git
 
 git clone https://github.com/Dancan6108/wifi_lab.git
 
-cd wifi_lab.py
+cd wifi_lab
 
 chmod +x wifi.py
 
