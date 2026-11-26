@@ -1,4 +1,4 @@
-WiFi Security Lab - WPA2 Handshake Learning Tool
+
 sudo apt update
 sudo apt install git
 git clone https://github.com/Dancan6108/wifi_lab.git
