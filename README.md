@@ -15,7 +15,7 @@ chmod +x wifi.py
 
 This is a Python lab tool that helps students understand how WPA2 WiFi security works.
 
-Many students use WiFi every day but don't know:
+Many wifi users use WiFi every day but don't know:
 - What is a handshake?
 - Why does a weak password make WiFi weak?
 - Why does WPA2 need a strong password?
@@ -55,14 +55,8 @@ You must have ALL of these before you run it:
 
 All testing is done OFFLINE on a capture file from your own lab. No data is sent to the internet.
 
-## 5. What This Project Is NOT
-
-- ❌ NOT a tool to hack other people's WiFi
-- ❌ NOT a tool to steal passwords
-- ❌ NOT for school WiFi, cafe WiFi, or neighbour WiFi
-- ❌ NOT for use without permission
-
-Anyone who uses it outside a lab is misusing it.
+## 5.USE ONLY ON WIFI YOU OWN OR HAVE PERMISSION TO TEST 
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
 ## 6. Defence Lessons From This Lab
 
