@@ -1,4 +1,4 @@
- Permission denied when running ./wifi_lab.py
+Permission denied when running ./wifi.py
 Cause: You forgot to make the file executable.
 Fix:bash
 chmod +x wifi.py
