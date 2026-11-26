@@ -1,0 +1,30 @@
+ Permission denied when running ./wifi_lab.py
+Cause: You forgot to make the file executable.
+Fix:bash
+chmod +x wifi.py
+sudo ./wifi.py --interface wlan0
+If you don't do chmod +x, Linux will not allow you to run it directly.
+3. airmon-ng: command not found / airodump-ng: command not found
+Cause: Aircrack-ng suite is not installed.
+Fix: Install it in Kali / Ubuntu before running:bash
+sudo apt update
+sudo apt install aircrack-ng
+4. No networks detected / Scan CSV not generated
+Cause: Your adapter does not support monitor mode, or it is still in managed mode.
+Fix:
+Use an adapter that supports monitor mode (e.g. Alfa, TP-Link with supported chipset)Check your interface name with iwconfig - it may be wlan0 or wlan1, not always wlan0Make sure no other program is using the adapter5. Handshake capture file was not created
+Cause: No device connected / reconnected to your OWN lab router during capture, so no handshake was created.
+Fix: In your lab, disconnect and reconnect YOUR OWN phone/laptop to YOUR OWN router while capturing. A handshake only happens when a device connects.
+6. File not found for wordlist
+Cause: You typed a wrong path. The tool looks for the wordlist in your Home folder.
+Fix: Check the file exists:bash
+ls ~/rockyou
+txtUse the full correct path. Example: wordlists/lab.txt
+7. Interface is busy / Monitor mode fails to stop
+Cause: The tool was stopped with Ctrl+C and monitor mode was left on.
+Fix:bash
+sudo airmon-ng stop wlan0mon
+sudo systemctl restart NetworkManager
+8. Tool runs but password is not found
+Cause: Your lab password is NOT in the wordlist. This is actually GOOD.
+Fix: This means your password is strong. Try a weak lab password like 12345678 for testing, then change it back to a strong 16+ character password after the lab.
