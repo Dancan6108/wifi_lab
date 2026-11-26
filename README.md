@@ -1,8 +1,12 @@
 
 sudo apt update
+
 sudo apt install git
+
 git clone https://github.com/Dancan6108/wifi_lab.git
+
 cd wifi_lab.py
+
 chmod +x wifi.py
 
 
